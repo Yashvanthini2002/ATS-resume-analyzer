@@ -1,0 +1,5 @@
+{
+  "name": "ATS Resume Analyzer",
+  "description": "An AI-powered tool that analyzes resumes against job descriptions to provide a compatibility score, detailed feedback, and keyword suggestions, simulating how modern Applicant Tracking Systems (ATS) work.",
+  "requestFramePermissions": []
+}
